@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PET ATHM</title>
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+         <link rel="stylesheet" href="css/relatorio.css">
+</head>
+<body>
+  <header>
+        <nav class="navbar navbar-expand-lg bg-success w-100">
+            <div class="container-fluid">
+              <a class="navbar-brand">
+             <img src="logo-pet-athm.png" alt="Logo PET ATHM" class="logo-navbar">
+              </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                 aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav ">
+                        <li class="nav-item">
+                            <a class="nav-link active link-light" aria-current="page" href="index.html">Login</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link link-light" href="cadastro.html">Cadastro</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link link-light" href="produto.html">Produto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link link-light" href="relatorio.html">Relatório</a>
+                        </li>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html">Login</a></li>
+                            <li><a class="dropdown-item" href="cadastro.html">Cadrastro</a></li>
+                            <li><a class="dropdown-item" href="produto.html">Produto</a></li>
+                            <li><a class="dropdown-item" href="relatorio.html">Relatório</a></li>
+                        </ul>
+                        </li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+      <main class="container-fluid py-4 px-4">
+
+        <div class="mb-4">
+            <h1 class="fw-bold">Painel Administrativo</h1>
+            <p class="text-secondary">Gerencie os cadastros, consultas e produtos da PET ATHM.</p>
+        </div>
+
+        <div class="row g-3 mb-4">
+
+            <div class="col-12 col-sm-6 col-xl-3">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-body">
+                        <p class="text-secondary mb-2">Animais cadastrados</p>
+                        <h2 class="fw-bold text-success">05</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-3">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-body">
+                        <p class="text-secondary mb-2">Consultas agendadas</p>
+                        <h2 class="fw-bold text-primary">05</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-3">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-body">
+                        <p class="text-secondary mb-2">Produtos disponíveis</p>
+                        <h2 class="fw-bold text-warning">10</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-3">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-body">
+                        <p class="text-secondary mb-2">Categorias</p>
+                        <h2 class="fw-bold text-info">08</h2>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="card shadow-sm border-0 mb-4">
+            <div class="card-body">
+                <h4 class="fw-bold mb-3">Consultas agendadas</h4>
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-success">
+                            <tr>
+                                <th>Animal</th>
+                                <th>Raça</th>
+                                <th>Sexo</th>
+                                <th>Data</th>
+                                <th>Horário</th>
+                                <th>Local</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Luna</td>
+                                <td>Shih-tzu</td>
+                                <td>Fêmea</td>
+                                <td>10/12/2026</td>
+                                <td>09:00 - 09:40</td>
+                                <td>Rua do Carmo, 120 - Sabará</td>
+                            </tr>
+                            <tr>
+                                <td>Thor</td>
+                                <td>Labrador</td>
+                                <td>Macho</td>
+                                <td>11/12/2026</td>
+                                <td>14:00 - 14:40</td>
+                                <td>Avenida das Dores, 632 - Ribeirão das Neves</td>
+                            </tr>
+                            <tr>
+                                <td>Mel</td>
+                                <td>Golden Retriever</td>
+                                <td>Fêmea</td>
+                                <td>12/12/2026</td>
+                                <td>10:20 - 11:00</td>
+                                <td>Rua do Rosário, 250 - Betim</td>
+                            </tr>
+                            <tr>
+                                <td>Bob</td>
+                                <td>Poodle</td>
+                                <td>Macho</td>
+                                <td>13/12/2026</td>
+                                <td>15:20 - 16:00</td>
+                                <td>Rua Floriano Peixoto, 85 - Santa Luzia</td>
+                            </tr>
+                            <tr>
+                                <td>Nina</td>
+                                <td>Vira-lata</td>
+                                <td>Fêmea</td>
+                                <td>14/12/2026</td>
+                                <td>18:00 - 18:40</td>
+                                <td>Rua do Carmo, 120 - Sabará</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="card shadow-sm border-0 mb-4">
+            <div class="card-body">
+                <h4 class="fw-bold mb-3">Animais cadastrados</h4>
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-success">
+                            <tr>
+                                <th>Nome</th>
+                                <th>Raça</th>
+                                <th>Sexo</th>
+                                <th>Cidade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Luna</td>
+                                <td>Shih-tzu</td>
+                                <td>Fêmea</td>
+                                <td>Sabará</td>
+                            </tr>
+                            <tr>
+                                <td>Thor</td>
+                                <td>Labrador</td>
+                                <td>Macho</td>
+                                <td>Ribeirão das Neves</td>
+                            </tr>
+                            <tr>
+                                <td>Mel</td>
+                                <td>Golden Retriever</td>
+                                <td>Fêmea</td>
+                                <td>Betim</td>
+                            </tr>
+                            <tr>
+                                <td>Bob</td>
+                                <td>Poodle</td>
+                                <td>Macho</td>
+                                <td>Santa Luzia</td>
+                            </tr>
+                            <tr>
+                                <td>Nina</td>
+                                <td>Vira-lata</td>
+                                <td>Fêmea</td>
+                                <td>Sabará</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="card shadow-sm border-0 mb-4">
+            <div class="card-body">
+                <h4 class="fw-bold mb-3">Produtos da loja</h4>
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-success">
+                            <tr>
+                                <th>Produto</th>
+                                <th>Categoria</th>
+                                <th>Preço</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ração para Cães</td>
+                                <td>Rações</td>
+                                <td>R$ 89,99</td>
+                            </tr>
+                            <tr>
+                                <td>Coleira Pet</td>
+                                <td>Acessórios</td>
+                                <td>R$ 29,99</td>
+                            </tr>
+                            <tr>
+                                <td>Brinquedo Pet</td>
+                                <td>Brinquedos</td>
+                                <td>R$ 19,99</td>
+                            </tr>
+                            <tr>
+                                <td>Caminha Pet</td>
+                                <td>Camas</td>
+                                <td>R$ 119,99</td>
+                            </tr>
+                            <tr>
+                                <td>Shampoo Pet</td>
+                                <td>Higiene</td>
+                                <td>R$ 24,99</td>
+                            </tr>
+                            <tr>
+                                <td>Comedouro Duplo</td>
+                                <td>Alimentação</td>
+                                <td>R$ 34,99</td>
+                            </tr>
+                            <tr>
+                                <td>Guia Retrátil</td>
+                                <td>Acessórios</td>
+                                <td>R$ 39,99</td>
+                            </tr>
+                            <tr>
+                                <td>Petiscos para Cães</td>
+                                <td>Alimentação</td>
+                                <td>R$ 14,99</td>
+                            </tr>
+                            <tr>
+                                <td>Caixa de Transporte</td>
+                                <td>Transporte</td>
+                                <td>R$ 149,99</td>
+                            </tr>
+                            <tr>
+                                <td>Areia para Gatos</td>
+                                <td>Produtos para gatos</td>
+                                <td>R$ 27,99</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <div class="d-flex flex-wrap gap-2 mb-4">
+            <a href="cadastro.html" class="btn btn-success">Novo cadastro</a>
+            <a href="produto.html" class="btn btn-outline-success">Ver produtos</a>
+            <a href="index.html" class="btn btn-danger">Sair da Administração</a>
+        </div>
+
+    </main>
+
+    <footer class="bg-success text-white text-center py-3">
+        <p class="mb-0">PET ATHM - Cuidado em cada detalhe</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
